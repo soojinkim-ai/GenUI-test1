@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gen UI - Payment Recovery Flow Generator</title>
+    <link rel="stylesheet" href="app.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    
+    <!-- Home Screen State -->
+    <div id="home-screen" class="screen active">
+        <div class="glass-container hero-section">
+            <h1 class="gradient-text">Gen UI Tool</h1>
+            <p class="subtitle">Generate payment decline recovery UI and flows with AI</p>
+            
+            <div class="input-group">
+                <input type="text" id="main-prompt" placeholder="Generate payment recovery flows" value="Generate payment recovery flows">
+                <button id="enter-btn" class="glow-button">
+                    <span>Enter</span>
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Workspace Screen State (Hidden by default) -->
+    <div id="workspace-screen" class="screen">
+        <header class="workspace-header">
+            <div class="logo">Gen UI</div>
+            <div class="current-prompt-display">"Generate payment recovery flows"</div>
+            <button id="new-btn" class="secondary-btn">New</button>
+        </header>
+
+        <div class="workspace-layout">
+            <!-- Left Panel: Parameters -->
+            <aside class="panel left-panel">
+                <h3>Parameters</h3>
+                <div class="form-group">
+                    <label for="param-region">Region</label>
+                    <select id="param-region">
+                        <option value="US">United States</option>
+                        <option value="EU">Europe</option>
+                        <option value="APAC">APAC</option>
+                        <option value="LATAM">Latin America</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="param-decline">Decline Type</label>
+                    <select id="param-decline">
+                        <option value="insufficient">Insufficient Funds</option>
+                        <option value="expired">Expired Card</option>
+                        <option value="fraud">Suspected Fraud</option>
+                        <option value="sca">SCA Required</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="param-health">FOP Health Score</label>
+                    <input type="range" id="param-health" min="1" max="5" value="4">
+                    <div class="range-labels"><span>1</span><span>5</span></div>
+                </div>
+                
+                <div class="form-group prompt-refine">
+                    <label for="refine-prompt">Refine Prompt</label>
+                    <textarea id="refine-prompt" placeholder="Add nuances or instructions..."></textarea>
+                    <button class="btn-small glow-button">Apply</button>
+                </div>
+            </aside>
+
+            <!-- Center Panel: Viewport -->
+            <main class="panel center-panel">
+                <div class="viewport-container">
+                    <div class="viewport-header">
+                        <span>Preview (412px × 892px)</span>
+                    </div>
+                    <!-- The actual simulated mobile screen -->
+                    <div class="mobile-frame" style="width: 412px; height: 892px;">
+                        <!-- Generated UI will be injected here -->
+                        <div class="mock-generated-ui">
+                            <div style="color: #aaa; text-align: center; padding-top: 50%;">
+                                <div class="spinner"></div>
+                                <p>Generating UI...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Right Panel: Reasoning -->
+            <aside class="panel right-panel">
+                <h3>Design Reasoning</h3>
+                <div class="reasoning-content">
+                    <div class="reasoning-item">
+                        <h4>Logic Applied</h4>
+                        <p>User has 1 existing FOP with health score > 4. Recommending fixing the FOP as per rules.</p>
+                    </div>
+                    <div class="reasoning-item">
+                        <h4>Design Decisions</h4>
+                        <p>Using BottomSheet container. Enforcing sentence case on all labels. Using `--color-primary` for the main action button to ensure visibility.</p>
+                    </div>
+                    <div class="reasoning-item">
+                        <h4>Regional Nuances</h4>
+                        <p>For APAC users, eWallets are prioritized if available. (Not applicable in this mock scenario).</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

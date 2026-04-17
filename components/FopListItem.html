@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOP List Item Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .fop-list-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-16);
+            padding: var(--spacing-16);
+            background-color: var(--color-surface-container);
+            border-radius: var(--radius-large);
+            width: 100%;
+            max-width: 500px; /* For demo purposes */
+            box-sizing: border-box;
+        }
+
+        .fop-art {
+            width: 64px;
+            height: 40px;
+            border-radius: var(--radius-small);
+            background-color: #FFFFFF;
+            border: 1px solid var(--color-outline-variant);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .fop-art img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+        }
+
+        /* Mock logo text for Shop Pay */
+        .mock-logo {
+            font-family: sans-serif;
+            font-weight: bold;
+            color: #5C3BFF;
+            font-size: 14px;
+        }
+
+        .fop-text-container {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-2);
+            flex: 1;
+        }
+
+        .fop-name {
+            font-size: var(--body-large-size);
+            font-weight: 700;
+            color: var(--color-on-surface);
+            margin: 0;
+        }
+
+        .fop-identifier {
+            font-size: var(--body-medium-size);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+        }
+
+        .fop-status {
+            font-size: var(--body-medium-size);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+        }
+
+        .fop-status.error {
+            color: var(--color-error);
+        }
+
+        .trailing-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+        }
+
+        .chevron {
+            width: 10px;
+            height: 10px;
+            border-top: 2px solid var(--color-on-surface-variant);
+            border-right: 2px solid var(--color-on-surface-variant);
+            transform: rotate(45deg);
+        }
+
+        .radio-checked {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            border: 2px solid var(--color-primary);
+            position: relative;
+        }
+
+        .radio-checked::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background-color: var(--color-primary);
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Standalone / Chevron Variant -->
+    <div class="fop-list-item">
+        <div class="fop-art">
+            <!-- Mocking the Shop Pay logo -->
+            <span class="mock-logo">shop<span style="background-color:#5C3BFF; color:white; border-radius:2px; padding:0 2px;">Pay</span></span>
+        </div>
+        <div class="fop-text-container">
+            <h3 class="fop-name">Shop Pay</h3>
+            <p class="fop-identifier">hello**bkd@gmail.com</p>
+            <p class="fop-status error">Insufficient balance: Rp8.000</p>
+        </div>
+        <div class="trailing-item">
+            <div class="chevron"></div>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- List / Selected Variant -->
+    <div class="fop-list-item">
+        <div class="fop-art">
+             <span class="mock-logo">shop<span style="background-color:#5C3BFF; color:white; border-radius:2px; padding:0 2px;">Pay</span></span>
+        </div>
+        <div class="fop-text-container">
+            <h3 class="fop-name">Shop Pay</h3>
+            <p class="fop-identifier">hello**bkd@gmail.com</p>
+            <p class="fop-status">Recommended</p>
+        </div>
+        <div class="trailing-item">
+            <div class="radio-checked"></div>
+        </div>
+    </div>
+</body>
+</html>

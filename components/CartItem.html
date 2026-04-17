@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Item Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-16);
+            padding: var(--spacing-16);
+            background-color: var(--color-background);
+            border-bottom: 1px solid var(--color-outline-variant);
+        }
+
+        .item-image {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-small);
+            background-color: var(--color-surface-container-high); /* Fallback background */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .item-details {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-2);
+            flex: 1;
+        }
+
+        .primary-line {
+            font-size: var(--body-large-size);
+            font-weight: 700;
+            color: var(--color-on-surface);
+            margin: 0;
+            text-transform: lowercase;
+        }
+        
+        .primary-line::first-letter {
+            text-transform: uppercase;
+        }
+
+        .second-line {
+            font-size: var(--body-medium-size);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+        }
+
+        .item-price-container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: var(--spacing-2);
+        }
+
+        .price-main {
+            font-size: var(--body-large-size);
+            font-weight: 700;
+            color: var(--color-on-surface);
+            margin: 0;
+        }
+
+        .price-secondary {
+            font-size: var(--body-medium-size);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+            text-decoration: line-through; /* Often used for original price */
+        }
+        
+        /* Placeholder icon for image */
+        .placeholder-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--color-on-surface-variant);
+        }
+    </style>
+</head>
+<body>
+    <div class="cart-item">
+        <div class="item-image">
+            <!-- Placeholder SVG for the image -->
+            <svg class="placeholder-icon" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/>
+                <polyline points="21 15 16 10 5 21" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+        <div class="item-details">
+            <h2 class="primary-line">Primary line</h2>
+            <p class="second-line">Second line</p>
+        </div>
+        <div class="item-price-container">
+            <p class="price-main">$X.XX</p>
+            <p class="price-secondary">$X.XX</p>
+        </div>
+    </div>
+</body>
+</html>

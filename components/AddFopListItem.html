@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add FOP List Item Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .add-fop-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-16);
+            padding: var(--spacing-16);
+            background-color: var(--color-surface-container);
+            border-radius: var(--radius-large);
+            width: 100%;
+            max-width: 500px; /* For demo purposes */
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+
+        .icon-box {
+            width: 64px;
+            height: 40px;
+            border-radius: var(--radius-small);
+            border: 1px dashed var(--color-outline);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: transparent;
+        }
+
+        .icon-box svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--color-on-surface-variant);
+        }
+
+        .label {
+            font-size: var(--body-large-size);
+            font-weight: 700;
+            color: var(--color-on-surface);
+            margin: 0;
+            /* Sentence case compliance rule */
+            text-transform: lowercase;
+        }
+        
+        .label::first-letter {
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="add-fop-item">
+        <div class="icon-box">
+            <!-- Placeholder Credit Card Icon -->
+            <svg viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/>
+            </svg>
+        </div>
+        <h3 class="label">Add credit or debit card</h3>
+    </div>
+</body>
+</html>

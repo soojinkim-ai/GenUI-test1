@@ -1,0 +1,77 @@
+:root {
+  /* Core Brand & Interaction */
+  --color-primary: #0E57D0;
+  --color-primary-variant: #0E57D0;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D3E3FD;
+  --color-on-primary-container: #0842A1;
+  --color-secondary: #01639C;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #C1E7FF;
+  --color-on-secondary-container: #004A76;
+
+  /* Semantic Color Tokens */
+  --color-error: #B3261E;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #F9DEDC;
+  --color-on-error-container: #8C1D18;
+  --color-error-surface-container-high: #FFE1E2;
+  --color-info: #1157CE;
+  --color-on-info: #FFFFFF;
+  --color-info-surface-container-high: #DCE9FD;
+  --color-positive: #006C35;
+  --color-on-positive: #FFFFFF;
+  --color-positive-surface-container-high: #DAEED5;
+  --color-warning: #9A4600;
+  --color-on-warning: #FFFFFF;
+  --color-warning-surface-container-high: #FBE6C0;
+  --color-disabled: #1C1B1F61;
+  --color-disabled-variant: #1C1B1F1F;
+
+  /* Surfaces & Backgrounds */
+  --color-background: #FFFFFF;
+  --color-on-background: #1F1F1F;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #1F1F1F;
+  --color-on-surface-variant: #444746;
+  --color-outline: #747775;
+  --color-outline-variant: #C4C7C5;
+
+  /* Spacing Tokens */
+  --spacing-0: 0px;
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+
+  /* Shape Tokens */
+  --radius-extra-small: 4px;
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-large: 16px;
+  --radius-full: 9999px;
+
+  /* Typography Tokens */
+  --font-family: 'Roboto', 'Inter', sans-serif;
+  
+  --headline-small-size: 24px;
+  --headline-small-height: 1.33;
+  
+  --body-large-size: 16px;
+  --body-large-height: 1.5;
+  
+  --body-medium-size: 14px;
+  --body-medium-height: 1.43;
+  
+  --body-small-size: 12px;
+  --body-small-height: 1.33;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-on-background);
+  background-color: var(--color-background);
+}

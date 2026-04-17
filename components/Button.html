@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .button-container {
+            padding: var(--spacing-16);
+            display: flex;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--color-primary);
+            color: var(--color-on-primary);
+            border: none;
+            border-radius: var(--radius-full);
+            padding: var(--spacing-12) var(--spacing-24);
+            font-size: var(--body-large-size);
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            width: auto;
+            box-sizing: border-box;
+        }
+
+        .btn:hover {
+            background-color: var(--color-primary-variant);
+        }
+
+        .btn.full-width {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container">
+        <!-- Standard Button -->
+        <button class="btn">Buy</button>
+    </div>
+
+    <div class="button-container">
+        <!-- Full Width Button -->
+        <button class="btn full-width">Buy</button>
+    </div>
+</body>
+</html>

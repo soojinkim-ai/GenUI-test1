@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Headline",
+    "type": "component",
+    "description": "A component with a main title and subtext for recovery actions.",
+    "properties": {
+      "text": "string",
+      "subtext": "string"
+    },
+    "styling": {
+      "textColor": "var(--color-on-surface)",
+      "subtextColor": "var(--color-on-surface-variant)",
+      "fontSize": "var(--headline-small-size)",
+      "subtextFontSize": "var(--body-medium-size)",
+      "gap": "var(--spacing-4)"
+    }
+  },
+  {
+    "name": "CartItem",
+    "type": "component",
+    "description": "Displays the product or SKU user attempts to buy.",
+    "properties": {
+      "skuName": "string",
+      "merchantName": "string",
+      "price": "string",
+      "secondaryPrice": "string",
+      "imageUrl": "string"
+    },
+    "styling": {
+      "primaryTextColor": "var(--color-on-surface)",
+      "secondaryTextColor": "var(--color-on-surface-variant)",
+      "priceTextColor": "var(--color-on-surface)",
+      "secondaryPriceTextColor": "var(--color-on-surface-variant)",
+      "imageBorderRadius": "var(--radius-small)",
+      "padding": "var(--spacing-16)",
+      "gap": "var(--spacing-16)"
+    }
+  },
+  {
+    "name": "FopListItem",
+    "type": "component",
+    "description": "A single form of payment item, usable as standalone or in a list.",
+    "properties": {
+      "fopName": "string",
+      "identifier": "string",
+      "statusMessage": "string",
+      "isError": "boolean",
+      "trailingControl": "string",
+      "logoUrl": "string"
+    },
+    "styling": {
+      "textColor": "var(--color-on-surface)",
+      "secondaryTextColor": "var(--color-on-surface-variant)",
+      "errorColor": "var(--color-error)",
+      "borderRadius": "var(--radius-large)",
+      "backgroundColor": "var(--color-surface-container)"
+    }
+  },
+  {
+    "name": "AddFopListItem",
+    "type": "component",
+    "description": "An item to add a new form of payment.",
+    "properties": {
+      "label": "string",
+      "fopFamily": "string"
+    },
+    "styling": {
+      "textColor": "var(--color-on-surface)",
+      "borderRadius": "var(--radius-large)",
+      "backgroundColor": "var(--color-surface-container)",
+      "iconBorderColor": "var(--color-outline-variant)"
+    }
+  },
+  {
+    "name": "ToS",
+    "type": "component",
+    "description": "Terms of Service text with links.",
+    "properties": {
+      "text": "string"
+    },
+    "styling": {
+      "textColor": "var(--color-on-surface-variant)",
+      "linkColor": "var(--color-primary)",
+      "fontSize": "var(--body-small-size)"
+    }
+  },
+  {
+    "name": "Button",
+    "type": "component",
+    "description": "Action button",
+    "properties": {
+      "label": "string",
+      "variant": "string",
+      "fullWidth": "boolean"
+    },
+    "styling": {
+      "backgroundColor": "var(--color-primary)",
+      "textColor": "var(--color-on-primary)",
+      "borderRadius": "var(--radius-full)",
+      "fontSize": "var(--body-large-size)"
+    }
+  },
+  {
+    "name": "BottomSheet",
+    "type": "container",
+    "description": "The container viewport for the recovery flow.",
+    "properties": {
+      "title": "string"
+    },
+    "styling": {
+      "backgroundColor": "var(--color-surface)",
+      "borderRadiusTop": "var(--radius-extra-large)",
+      "padding": "var(--spacing-16)"
+    }
+  },
+  {
+    "name": "text",
+    "type": "component",
+    "description": "Generic text component",
+    "properties": {
+      "className": "string",
+      "children": "string"
+    }
+  },
+  {
+    "name": "container",
+    "type": "container",
+    "description": "Generic container component",
+    "properties": {
+      "className": "string"
+    }
+  },
+  {
+    "name": "Header",
+    "type": "component",
+    "description": "A header for flow sections, featuring a logo and a large title.",
+    "properties": {
+      "title": "string",
+      "subtitle": "string",
+      "logoUrl": "string"
+    },
+    "styling": {
+      "backgroundColor": "#303030",
+      "fontSize": "100px",
+      "textColor": "#f2f2f2",
+      "borderRadiusTop": "60px"
+    }
+  }
+]

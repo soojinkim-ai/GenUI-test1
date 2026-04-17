@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .tos-container {
+            padding: var(--spacing-16);
+            background-color: var(--color-background);
+        }
+
+        .tos-text {
+            font-size: var(--body-small-size);
+            line-height: var(--body-small-height);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+            text-align: left;
+        }
+
+        .tos-text a {
+            color: var(--color-primary);
+            text-decoration: underline;
+            font-weight: 500;
+        }
+
+        .tos-text a:hover {
+            color: var(--color-primary-variant);
+        }
+    </style>
+</head>
+<body>
+    <div class="tos-container">
+        <p class="tos-text">
+            By continuing, you agree to the Google Payments <a href="#">Terms of Service</a>. The <a href="#">Privacy Notice</a> describes how your data is handled.
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headline Component</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .headline-component {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-4);
+            padding: var(--spacing-16);
+            background-color: var(--color-background);
+        }
+
+        .headline-text {
+            font-size: var(--headline-small-size);
+            font-weight: 700; /* Bold as in image */
+            line-height: var(--headline-small-height);
+            color: var(--color-on-surface);
+            margin: 0;
+            /* Sentence case compliance rule */
+            text-transform: lowercase;
+        }
+        
+        .headline-text::first-letter {
+            text-transform: uppercase;
+        }
+
+        .subtext {
+            font-size: var(--body-medium-size);
+            line-height: var(--body-medium-height);
+            color: var(--color-on-surface-variant);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="headline-component">
+        <h1 class="headline-text">Payment declined with [FOP name]</h1>
+        <p class="subtext">Recovery action test goes here</p>
+    </div>
+</body>
+</html>

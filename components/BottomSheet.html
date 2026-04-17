@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bottom Sheet Viewport</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        body {
+            margin: 0;
+            background-color: #E8EEF6; /* Simulating background under sheet */
+            display: flex;
+            align-items: flex-end;
+            height: 100vh;
+        }
+
+        .bottom-sheet {
+            width: 100%;
+            background-color: var(--color-surface);
+            border-top-left-radius: var(--radius-extra-large);
+            border-top-right-radius: var(--radius-extra-large);
+            box-shadow: 0px -4px 12px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+        }
+
+        .drag-handle-container {
+            display: flex;
+            justify-content: center;
+            padding: var(--spacing-8) 0;
+        }
+
+        .drag-handle {
+            width: 32px;
+            height: 4px;
+            background-color: var(--color-outline-variant);
+            border-radius: var(--radius-full);
+        }
+
+        .sheet-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--spacing-8) var(--spacing-16);
+            border-bottom: 1px solid var(--color-outline-variant);
+        }
+
+        .icon-button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: var(--spacing-8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-full);
+        }
+
+        .icon-button:hover {
+            background-color: var(--color-surface-container-low);
+        }
+
+        .icon-button svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--color-on-surface);
+        }
+
+        .page-title {
+            font-size: var(--headline-small-size);
+            font-weight: 700;
+            color: var(--color-on-surface);
+            margin: 0;
+            text-align: center;
+            flex: 1;
+        }
+
+        .sheet-content {
+            padding: var(--spacing-16);
+            min-height: 100px;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-16);
+        }
+
+        /* Mock placeholder from image */
+        .placeholder-content {
+            background-color: #EDE8F5;
+            border: 1px dashed #B39DDB;
+            border-radius: var(--radius-medium);
+            padding: var(--spacing-24);
+            text-align: center;
+            color: #673AB7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-8);
+        }
+
+        .placeholder-icon {
+            width: 32px;
+            height: 32px;
+            fill: #673AB7;
+        }
+
+        .sheet-footer {
+            padding: var(--spacing-16);
+            border-top: 1px solid var(--color-outline-variant);
+        }
+    </style>
+</head>
+<body>
+    <div class="bottom-sheet">
+        <div class="drag-handle-container">
+            <div class="drag-handle"></div>
+        </div>
+        
+        <div class="sheet-header">
+            <button class="icon-button" aria-label="Close">
+                <!-- Close Icon -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+            
+            <h2 class="page-title">Page title</h2>
+            
+            <button class="icon-button" aria-label="Menu">
+                <!-- More Vert Icon -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="sheet-content">
+            <!-- Placeholder matching user's mock -->
+            <div class="placeholder-content">
+                <svg class="placeholder-icon" viewBox="0 0 24 24">
+                    <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/>
+                </svg>
+                <span>Replace this with another instance, or local component.</span>
+            </div>
+        </div>
+        
+        <div class="sheet-footer">
+            <!-- We reuse the button component style here conceptually -->
+            <button style="width: 100%; background-color: var(--color-primary); color: var(--color-on-primary); border: none; border-radius: var(--radius-full); padding: var(--spacing-12); font-size: var(--body-large-size); font-weight: 500; cursor: pointer;">Button label</button>
+        </div>
+    </div>
+</body>
+</html>
